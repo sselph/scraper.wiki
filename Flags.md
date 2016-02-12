@@ -38,6 +38,10 @@ The suffix added after rom name when creating image files. (default "-image")
 
 jpg or png, the format to write the images. (default "jpg")
 
+### -img_workers
+
+This limits the number of images that can be decompressed at the same time. This should help with lower memory systems that want to process the full size jpeg files.
+
 ### -mame
 
 If true we want to run in MAME mode.
@@ -65,6 +69,10 @@ Don't add thumbnails to the gamelist.
 ### -output_file file
 
 The XML file to output to. (default "gamelist.xml")
+
+### -overview_len
+
+Limit the overview field in the xml
 
 ### -refresh
 
