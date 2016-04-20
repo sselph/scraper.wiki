@@ -4,7 +4,7 @@ If you've scraped one of your systems and there have been games not found by the
 
 If you're using a Raspberry Pi and you'd have hundreds of games to scrape again, either move those that you know are missing to a separate folder to scrape and/or use the following command to speed things up:
 
-    cd /ROM DIRECTORY
-    scraper -thumb_only -missing missing.csv -workers 4 -append
+`cd /ROM DIRECTORY`
+`/opt/retropie/supplementary/scraper/scraper -thumb_only -missing file.csv -workers 4`
 
 What this does is downloads only the thumbnail (if not already done so when you last scraped), uses all 4 cores, skips things in the previous run, and most important creates a file containing the hashes of the 'missing' games. This file will be called **missing.csv** and should be in the same directory your roms. Once you have this file, open it up and add a column for the ID in thegamesdb and fill them in. Then upload it to your favourite file-sharing website and [post the link in this Issue (20)](https://github.com/sselph/scraper/issues/20) .
