@@ -7,7 +7,7 @@ If you're using a RetroPie and would have hundreds of games to scrape again, eit
     cd /ROM DIRECTORY
     /opt/retropie/supplementary/scraper/scraper -thumb_only -missing file.csv -workers 4
 
-Example for Scraping N64 using the above command:
+Example for Scraping the N64 folder using the above command:
 
     cd /home/pi/RetroPie/roms/n64
     /opt/retropie/supplementary/scraper/scraper -thumb_only -missing file.csv -workers 4
