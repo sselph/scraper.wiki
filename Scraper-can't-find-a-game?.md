@@ -2,7 +2,7 @@ If you've scraped one of your systems and there have been games not found by the
 
     -missing file
 
-If you're using a Raspberry Pi and you'd have hundreds of games to scrape again, either move those that you know are missing to a separate folder to scrape and/or use the following command to speed things up:
+If you're using a RetroPie and would have hundreds of games to scrape again, either move those that you know are missing to a separate folder to scrape and/or use the following command to speed things up:
 
     cd /ROM DIRECTORY
     /opt/retropie/supplementary/scraper/scraper -thumb_only -missing file.csv -workers 4
