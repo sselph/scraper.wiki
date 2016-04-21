@@ -10,7 +10,7 @@ If you're using RetroPie and would have hundreds of games to scrape again, eithe
 If you are not using RetroPie or if you have decided to install the scraper manually, then the command will be slightly different:
 
     cd /ROM DIRECTORY
-    scraper -thumb_only -missing missing.csv -workers 4 -append 
+    scraper -thumb_only -missing file.csv -workers 4 -append 
 
 Example for Scraping the N64 folder using the above command:
 
