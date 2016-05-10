@@ -66,6 +66,10 @@ Use a nested img directory structure that matches rom structure.
 
 Don't add thumbnails to the gamelist.
 
+### -use_nointro_name=false
+
+Scrape without the regions (USA, Europe, Japan etc.) in the game titles.
+
 ### -output_file file
 
 The XML file to output to. (default "gamelist.xml")
