@@ -4,10 +4,12 @@
 * Nintendo 64
 * Nintendo Gameboy
 * Nintendo Gameboy Color
+* Nintendo Virtual Boy
 
 **Sega:**
-* Master System
-* Genesis
+* Sega SG-1000
+* Sega Master System
+* Sega Genesis
 * Sega CD
 * Sega 32X
 * Sega Game Gear
