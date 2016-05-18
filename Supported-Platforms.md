@@ -15,5 +15,8 @@
 * Sega Game Gear
 * Sega Dreamcast
 
+**Sony:**
+* Playstation 1
+
 **NEC:**
 * TurboGrafx 16
