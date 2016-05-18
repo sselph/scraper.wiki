@@ -13,6 +13,7 @@
 * Sega CD
 * Sega 32X
 * Sega Game Gear
+* Sega Dreamcast
 
 **NEC:**
 * TurboGrafx 16
