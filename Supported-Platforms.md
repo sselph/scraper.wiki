@@ -1,5 +1,9 @@
+**Coleco:**
+*ColecoVision
+
 **Neo Geo:**
 * Neo Geo Pocket
+* Neo Geo Pocket Color
 
 **Nintendo:**
 * Nintendo Entertainment System
