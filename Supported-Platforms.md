@@ -1,5 +1,5 @@
 **Coleco:**
-*ColecoVision*
+* ColecoVision
 
 **Neo Geo:**
 * Neo Geo Pocket
