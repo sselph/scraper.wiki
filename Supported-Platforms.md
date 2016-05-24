@@ -1,6 +1,12 @@
 **Coleco:**
 * ColecoVision
 
+**General Consumer Electronics:**
+* Vectrex (Coming Soon)
+
+**Mattel Electronics:**
+* Intellivision (Coming Soon)
+
 **Neo Geo:**
 * Neo Geo Pocket
 * Neo Geo Pocket Color
