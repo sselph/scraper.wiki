@@ -1,3 +1,6 @@
+**Atari:**
+* Lynx
+
 **Coleco:**
 * ColecoVision
 
