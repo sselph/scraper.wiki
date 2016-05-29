@@ -1,4 +1,5 @@
 **Atari:**
+* Jaguar
 * Lynx
 
 **Coleco:**
