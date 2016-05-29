@@ -1,4 +1,5 @@
 **Atari:**
+* 7800
 * Jaguar
 * Lynx
 
