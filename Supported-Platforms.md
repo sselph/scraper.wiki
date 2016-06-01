@@ -7,10 +7,10 @@
 * ColecoVision
 
 **General Consumer Electronics:**
-* Vectrex (Coming Soon)
+* Vectrex
 
 **Mattel Electronics:**
-* Intellivision (Coming Soon)
+* Intellivision
 
 **Neo Geo:**
 * Neo Geo Pocket
