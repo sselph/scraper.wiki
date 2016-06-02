@@ -12,7 +12,7 @@
 **Mattel Electronics:**
 * Intellivision
 
-**Neo Geo:**
+**SNK:**
 * Neo Geo Pocket
 * Neo Geo Pocket Color
 
