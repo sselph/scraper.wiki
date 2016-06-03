@@ -1,4 +1,4 @@
-Steven Selph's scraper is the simplest and best way of scraping roms (provided that the systems are supported.) It can be installed and used from the setup menu (menu 3)
+Steven Selph's scraper is the simplest and best way of scraping roms (provided that the systems are supported.) It can be installed and used from the post-setup menu (third selection from top).
 
 **Note:  Before you can use this scraper you have to exit EmulationStation by pressing F4 or quit from the start menu so that the gamelists are created properly. It may take some time for the XML files to build. This will also only work if your roms are located in the local roms folder and not on an external device.**
 
