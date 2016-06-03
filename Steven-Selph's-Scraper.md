@@ -2,8 +2,9 @@ Steven Selph's scraper is the simplest and best way of scraping roms (provided t
 
 **Note:  Before you can use this scraper you have to exit EmulationStation by pressing F4 or quit from the start menu so that the gamelists are created properly. It may take some time for the XML files to build. This will also only work if your roms are located in the local roms folder and not on an external device.**
 
-then to access the setup script from the terminal you can type
-**Note:  If you are remotely running this script you must be logged in with pi otherwise it will confuse the scraper.**
+Once out of EmulationStation, a bash prompt is displayed which will allow us to enter individual commands and run the scraper.
+
+**Note:  If you are remotely running this script you must be logged in with the user pi otherwise it will confuse the scraper.  The default password for the pi user is "raspberry" without quotes.**
 ```
 sudo /home/pi/RetroPie-Setup/retropie_setup.sh
 ```
