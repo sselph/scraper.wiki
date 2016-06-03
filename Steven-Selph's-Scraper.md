@@ -4,7 +4,7 @@ Steven Selph's scraper is the simplest and best way of scraping roms (provided t
 
 Once out of EmulationStation, a bash prompt is displayed which will allow us to enter individual commands and run the scraper.
 
-**Note:  If you are remotely running this script you must be logged in with the user "pi" otherwise it will confuse the scraper.  The default password for the "pi" user is "raspberr" both without quotes**
+**Note:  If you are remotely running this script you must be logged in with the user "pi" otherwise it will confuse the scraper.  The default password for the "pi" user is "raspberry" both without quotes**
 ```
 sudo /home/pi/RetroPie-Setup/retropie_setup.sh
 ```
