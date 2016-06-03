@@ -49,7 +49,7 @@ or
 /opt/retropie/configs/all/emulationstation/gamelists
 ```
 
-They can also be accessed over [samba shares](https://github.com/retropie/retropie-setup/wiki/First-Installation#samba-shares-needs-an-active-internet-connection)
+Both Downloaded Images and Gamelists can also be accessed over [samba shares](https://github.com/retropie/retropie-setup/wiki/First-Installation#samba-shares-needs-an-active-internet-connection)
 ```
 \\retropie\configs\all\emulationstation
 ```
