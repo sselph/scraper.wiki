@@ -29,7 +29,7 @@
 **Sega:**
 * Sega SG-1000
 * Sega Master System
-* Sega Genesis
+* Sega Genesis / Mega Drive
 * Sega CD
 * Sega 32X
 * Sega Game Gear
