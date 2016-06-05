@@ -6,7 +6,7 @@ This scraper downloads images and metadata primarily from online databases like 
 
 ## Supported Systems:
 
-This currently works with NES, SNES, N64, GB, GBC, GBA, MD, SMS, 32X, GG, PCE, A2600, LNX, MAME/FBA(see below), Dreamcast(bin/gdi), PSX(bin/cue), ScummVM, SegaCD ROMs.
+[A complete list is here.](https://github.com/sselph/scraper/wiki/Supported-Platforms)
 
 ## Platforms Supported:
 
