@@ -10,10 +10,12 @@ This scraper downloads images and metadata primarily from online databases like 
 
 ## Platforms Supported:
 
+Anything you can compile [Go](https://golang.org/doc/install/source) on. I provide precompiled binaries for:
+
 - Windows
 - Mac
 - Linux
-- Raspberry Pi 
+- Raspberry Pi
 
 **Note** that if you are using RetroPie, the scraper can easily be used and installed through the RetroPie Setup Script - you can see the documentation for it [**HERE**](https://github.com/RetroPie/RetroPie-Setup/wiki/scraper)
 
