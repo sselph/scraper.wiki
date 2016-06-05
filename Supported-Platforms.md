@@ -38,5 +38,7 @@
 **Sony:**
 * Playstation 1
 
+**ScummVM**
+
 **NEC:**
 * TurboGrafx 16
