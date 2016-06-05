@@ -6,7 +6,7 @@ This scraper downloads images and metadata primarily from online databases like 
 
 ## Supported Systems:
 
-[A complete list is here.](https://github.com/sselph/scraper/wiki/Supported-Platforms)
+[A complete list is **HERE**.](https://github.com/sselph/scraper/wiki/Supported-Platforms)
 
 ## Platforms Supported:
 
