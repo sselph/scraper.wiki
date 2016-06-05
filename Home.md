@@ -21,7 +21,7 @@ This scraper downloads images and metadata primarily from online databases like 
 
 You can install compiled binaries from the releases page [**HERE**](https://github.com/sselph/scraper/releases)
 
-you can also compile from source as described in the [README](https://github.com/sselph/scraper/blob/master/README.md)
+you can also compile from source as described in the [README](https://github.com/sselph/scraper#installation)
 
 Usage
 -----
