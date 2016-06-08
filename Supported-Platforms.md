@@ -11,6 +11,9 @@
 **General Consumer Electronics:**
 * Vectrex
 
+**Magnavox:**
+* Odyssey²
+
 **Mattel Electronics:**
 * Intellivision
 
