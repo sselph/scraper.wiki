@@ -17,9 +17,8 @@
 **Mattel Electronics:**
 * Intellivision
 
-**SNK:**
-* Neo Geo Pocket
-* Neo Geo Pocket Color
+**NEC:**
+* TurboGrafx 16
 
 **Nintendo:**
 * Nintendo Entertainment System
@@ -28,6 +27,8 @@
 * Nintendo Gameboy
 * Nintendo Gameboy Color
 * Nintendo Virtual Boy
+
+**ScummVM**
 
 **Sega:**
 * Sega SG-1000
@@ -38,10 +39,11 @@
 * Sega Game Gear
 * Sega Dreamcast
 
+**SNK:**
+* Neo Geo Pocket
+* Neo Geo Pocket Color
+
 **Sony:**
 * Playstation 1
 
-**ScummVM**
 
-**NEC:**
-* TurboGrafx 16
