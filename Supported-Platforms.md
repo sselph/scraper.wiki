@@ -8,6 +8,8 @@
 **Coleco:**
 * ColecoVision
 
+**Daphne**
+
 **General Consumer Electronics:**
 * Vectrex
 
@@ -40,6 +42,7 @@
 * Sega Dreamcast
 
 **SNK:**
+* Neo Geo
 * Neo Geo Pocket
 * Neo Geo Pocket Color
 
