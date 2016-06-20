@@ -10,6 +10,8 @@
 
 **Daphne**
 
+**Game & Watch**
+
 **General Consumer Electronics:**
 * Vectrex
 
