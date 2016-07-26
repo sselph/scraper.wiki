@@ -31,8 +31,9 @@
 * Nintendo Famicom Disk System
 * Super Nintendo
 * Nintendo 64
-* Nintendo Gameboy
-* Nintendo Gameboy Color
+* Nintendo Game Boy
+* Nintendo Game Boy Color
+* Nintendo Game Boy Advance
 * Nintendo Virtual Boy
 
 **ScummVM**
