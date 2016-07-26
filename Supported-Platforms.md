@@ -24,7 +24,8 @@
 * Intellivision
 
 **NEC:**
-* TurboGrafx 16
+* TurboGrafx 16 / PC Engine
+* SuperGrafx
 
 **Nintendo:**
 * Nintendo Entertainment System
