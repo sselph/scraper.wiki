@@ -28,6 +28,7 @@
 
 **Nintendo:**
 * Nintendo Entertainment System
+* Nintendo Famicom Disk System
 * Super Nintendo
 * Nintendo 64
 * Nintendo Gameboy
@@ -52,5 +53,4 @@
 
 **Sony:**
 * Playstation 1
-
 
