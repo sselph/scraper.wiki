@@ -56,3 +56,6 @@
 **Sony:**
 * Playstation 1
 
+**Texas Instruments:**
+* TI99/4A
+
